@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paradise Nursery - Online Plant Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌱 Paradise Nursery</h1>
+    <nav>
+      <input type="text" id="search" placeholder="Search plants...">
+      <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Available Plants</h2>
+    <div id="products" class="product-grid"></div>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <aside id="cartSidebar" class="sidebar hidden">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3 id="cartTotal">Total: $0</h3>
+    <button id="checkoutBtn">Checkout</button>
+    <button id="closeCart">Close</button>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Checkout</h2>
+      <form id="checkoutForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="address" placeholder="Shipping Address" required>
+        <select id="payment" required>
+          <option value="">Select Payment</option>
+          <option value="COD">Cash on Delivery</option>
+          <option value="Card">Credit/Debit Card</option>
+        </select>
+        <button type="submit">Place Order</button>
+        <button type="button" id="closeModal">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
